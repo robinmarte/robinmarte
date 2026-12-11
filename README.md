@@ -8,7 +8,7 @@
 
 <br>
 
-I work with data and AI tools: pulling numbers apart until they make sense, and building workflows where AI agents do careful, checkable work.
+I work with data and AI tools: pulling numbers apart until they make sense
 
 ### ✦ selected work
 
@@ -20,9 +20,5 @@ I work with data and AI tools: pulling numbers apart until they make sense, and 
 ### ✦ tools
 
 `Python` · `pandas` · `Matplotlib` · `SQL` · `Google Sheets` · `Git` · `Claude` · `Gemini`
-
-### ✦ now
-
-Finishing my B.S. and building toward analyst work at the edge of data and AI.
 
 <div align="center"><sub>✦</sub></div>
